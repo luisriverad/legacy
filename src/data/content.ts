@@ -10,6 +10,8 @@ export interface Program {
   audience: string
   title: string
   description: string
+  /** Video opcional que se reproduce al hacer clic (usa la imagen como poster). */
+  video?: string
   /** Clase opcional para ajustar el encuadre de la imagen (ej. 'object-top'). */
   objectClass?: string
   /** Oculta la etiqueta de código cuando la foto ya trae el nombre impreso. */
@@ -21,6 +23,7 @@ export const programs: Program[] = [
     id: 'apex-72',
     code: 'APEX',
     image: '/assets/apex-program.png',
+    video: '/assets/apex-program.mp4',
     objectClass: 'object-top',
     audience: 'Adultos · hombres y mujeres',
     title: 'El punto más allá del límite personal.',
@@ -29,7 +32,7 @@ export const programs: Program[] = [
   },
   {
     id: 'ares',
-    code: 'ARES',
+    code: 'ODYSSEY',
     image: '/assets/ares-program.png',
     objectClass: 'object-top',
     audience: 'Padres e hijos',
@@ -41,6 +44,7 @@ export const programs: Program[] = [
     id: 'nexus',
     code: 'NEXUS',
     image: '/assets/nexus-program.png',
+    video: '/assets/nexus-program.mp4',
     objectClass: 'object-[center_35%]',
     audience: 'Padre / hija o madre / hijo',
     title: 'Un vínculo. Un reto.',
@@ -49,7 +53,7 @@ export const programs: Program[] = [
   },
   {
     id: 'kairos',
-    code: 'KAIROS',
+    code: 'INVICTUS',
     image: '/assets/youth.jpg',
     audience: 'Jóvenes',
     title: 'El momento decisivo donde se forma el carácter.',
@@ -64,15 +68,6 @@ export const programs: Program[] = [
     title: 'Confianza, compromiso y cohesión bajo presión.',
     description:
       'Experiencias para empresas y equipos que necesitan construir vínculo real —el que no se rompe en el primer conflicto.',
-  },
-  {
-    id: 'ethos',
-    code: 'ETHOS',
-    image: '/assets/ethos.jpg',
-    audience: 'Reencuentro personal',
-    title: 'Carácter, filosofía y dirección de vida.',
-    description:
-      'Un espacio para detenerse, recalibrar y volver a tomar las riendas. Para quien siente que perdió el rumbo y quiere recuperarlo con claridad.',
   },
   {
     id: 'ignia',

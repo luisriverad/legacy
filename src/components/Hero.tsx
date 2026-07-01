@@ -2,12 +2,12 @@ import type { SubBrand } from './SubBrandCard'
 import SubBrandCard from './SubBrandCard'
 
 const subBrands: SubBrand[] = [
-  { glyph: 'apex', name: 'APEX', kicker: 'Adultos al límite máximo' },
-  { glyph: 'ares', name: 'ARES', kicker: 'Padres e hijos, vínculo\ny masculinidad sana' },
-  { glyph: 'nexus', name: 'NEXUS', kicker: 'Padre / hija o madre / hijo,\nvínculo eterno' },
-  { glyph: 'kairos', name: 'INVICTUS', kicker: 'Jóvenes forjando carácter' },
-  { glyph: 'pactum', name: 'PACTUM', kicker: 'Equipos de trabajo, presión extrema' },
-  { glyph: 'ignia', name: 'IGNIA', kicker: 'Sólo mujeres, fuego y carácter' },
+  { glyph: 'apex', name: 'APEX', kicker: 'Adultos al límite máximo', href: '#apex-72' },
+  { glyph: 'ares', name: 'ODYSSEY', kicker: 'Padres e hijos, vínculo\ny masculinidad sana', href: '#ares' },
+  { glyph: 'nexus', name: 'NEXUS', kicker: 'Padre / hija o madre / hijo,\nvínculo eterno', href: '#nexus' },
+  { glyph: 'kairos', name: 'INVICTUS', kicker: 'Jóvenes forjando carácter', href: '#kairos' },
+  { glyph: 'pactum', name: 'PACTUM', kicker: 'Equipos de trabajo, presión extrema', href: '#pactum' },
+  { glyph: 'ignia', name: 'IGNIA', kicker: 'Sólo mujeres, fuego y carácter', href: '#ignia' },
 ]
 
 export default function Hero() {

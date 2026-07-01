@@ -68,3 +68,43 @@
     color: oklch(0.62 0.2 38);
   }
 }
+
+/* Micro-clip: zoom/paneo tipo Ken Burns de ~8s que arranca y vuelve al origen */
+@keyframes kenburns {
+  0% {
+    transform: scale(1) translate(0, 0);
+    filter: brightness(0.82) contrast(1);
+  }
+  15% {
+    filter: brightness(1) contrast(1.05);
+  }
+  50% {
+    transform: scale(1.16) translate(-2.5%, -2%);
+  }
+  85% {
+    filter: brightness(1) contrast(1.05);
+  }
+  100% {
+    transform: scale(1) translate(0, 0);
+    filter: brightness(0.82) contrast(1);
+  }
+}
+.kenburns-play {
+  animation: kenburns 8s ease-in-out forwards;
+}
+@keyframes kenburns-progress {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+.kenburns-progress {
+  animation: kenburns-progress 8s linear forwards;
+}
+@media (prefers-reduced-motion: reduce) {
+  .kenburns-play {
+    animation: none;
+  }
+}

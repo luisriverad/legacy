@@ -3,7 +3,8 @@
     "allow": [
       "Skill(run)",
       "Skill(run:*)",
-      "Bash(open -a \"Google Chrome\" http://localhost:5174/)"
+      "Bash(open -a \"Google Chrome\" http://localhost:5174/)",
+      "Bash(echo \"exit: $?\")"
     ]
   }
 }

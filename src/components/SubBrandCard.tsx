@@ -72,11 +72,17 @@ export interface SubBrand {
   name: string
   tag?: string
   kicker: string
+  /** Ancla del programa correspondiente (ej. '#ares') para navegar al hacer clic. */
+  href?: string
 }
 
-export default function SubBrandCard({ glyph, name, tag, kicker }: SubBrand) {
+export default function SubBrandCard({ glyph, name, tag, kicker, href }: SubBrand) {
+  const Root = href ? 'a' : 'div'
   return (
-    <div className="relative aspect-square w-full bg-[#14110F] rounded-xl border border-border/50 flex flex-col items-center justify-center gap-3 px-4 text-center">
+    <Root
+      {...(href ? { href } : {})}
+      className="group relative aspect-square w-full bg-[#14110F] rounded-xl border border-border/50 flex flex-col items-center justify-center gap-3 px-4 text-center transition duration-300 hover:border-accent/60 hover:bg-[#181512] cursor-pointer"
+    >
       <span className="absolute top-3 left-3 w-3.5 h-3.5 border-t border-l border-brand-bone/25" />
       <span className="absolute top-3 right-3 w-3.5 h-3.5 border-t border-r border-brand-bone/25" />
       <span className="absolute bottom-3 left-3 w-3.5 h-3.5 border-b border-l border-brand-bone/25" />
@@ -93,6 +99,6 @@ export default function SubBrandCard({ glyph, name, tag, kicker }: SubBrand) {
       <p className="font-support font-semibold text-sm md:text-[0.95rem] tracking-[0.05em] uppercase text-brand-bone/80 leading-snug whitespace-pre-line">
         {kicker}
       </p>
-    </div>
+    </Root>
   )
 }
