@@ -10,6 +10,7 @@ import Manifesto from './components/Manifesto'
 import Safety from './components/Safety'
 import FinalCTA from './components/FinalCTA'
 import Footer from './components/Footer'
+import { MarkDivider } from './components/BrandMotifs'
 
 export default function App() {
   return (
@@ -22,6 +23,7 @@ export default function App() {
         <Programs />
         <ForWhom />
         <Experience />
+        <MarkDivider className="mx-auto max-w-5xl px-6 py-16" />
         <Community />
         <Manifesto />
         <Safety />

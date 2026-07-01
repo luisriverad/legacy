@@ -1,12 +1,14 @@
 import { principles } from '../data/content'
+import { MarkWatermark } from './BrandMotifs'
 
 export default function Philosophy() {
   return (
     <section
       id="filosofia"
-      className="relative pt-14 pb-14 px-6 bg-secondary/40 border-y border-border/60"
+      className="relative pt-14 pb-14 px-6 bg-secondary/40 border-y border-border/60 overflow-hidden"
     >
-      <div className="mx-auto max-w-7xl">
+      <MarkWatermark side="right" size="clamp(320px, 42vw, 600px)" className="opacity-[0.04]" />
+      <div className="relative z-10 mx-auto max-w-7xl">
         <div className="max-w-4xl">
           <div className="flex items-center gap-4 mb-6">
             <span className="inline-block w-8 h-px bg-accent" />

@@ -1,5 +1,6 @@
 import type { SubBrand } from './SubBrandCard'
 import SubBrandCard from './SubBrandCard'
+import Mark from './Mark'
 
 const subBrands: SubBrand[] = [
   { glyph: 'apex', name: 'APEX', kicker: 'Adultos al límite máximo', href: '#apex-72' },
@@ -20,6 +21,14 @@ export default function Hero() {
       />
       <div className="absolute inset-0 gradient-night" />
       <div className="absolute inset-0 bg-grain mix-blend-overlay opacity-40" />
+      {/* Galón gigante grabado en la montaña: la marca preside el Hero */}
+      <div className="pointer-events-none absolute -right-32 top-24 z-0 opacity-[0.06] select-none" aria-hidden="true">
+        <Mark size="clamp(360px, 52vw, 720px)" strokeWidth={9} />
+      </div>
+      {/* Indicador de scroll con el galón ascendente */}
+      <div className="pointer-events-none absolute bottom-6 left-1/2 z-20 -translate-x-1/2" aria-hidden="true">
+        <Mark size={28} strokeWidth={12} className="mark-rise" />
+      </div>
       <div className="relative z-10 mx-auto max-w-7xl px-6 pt-40 pb-20 min-h-screen flex flex-col justify-end">
         <p className="eyebrow mb-8 text-sm md:text-base">Donde el carácter se pone a prueba</p>
         <h1 className="font-display text-[clamp(2.5rem,7.5vw,7rem)] leading-[1.08] text-balance max-w-6xl">
@@ -49,8 +58,12 @@ export default function Hero() {
           </div>
         </div>
         <div className="mt-16 pt-10 border-t border-border/40 flex flex-col items-center gap-10">
-          <div className="font-display uppercase text-accent text-center leading-[0.95] tracking-[0.03em] text-4xl sm:text-6xl lg:text-7xl">
-            Built by the hard way
+          <div className="flex items-center justify-center gap-5 sm:gap-8">
+            <Mark size={44} strokeWidth={12} className="hidden sm:block opacity-80" />
+            <div className="font-display uppercase text-accent text-center leading-[0.95] tracking-[0.03em] text-4xl sm:text-6xl lg:text-7xl">
+              Built by the hard way
+            </div>
+            <Mark size={44} strokeWidth={12} className="hidden sm:block opacity-80 -scale-x-100" />
           </div>
           <div className="mx-auto max-w-3xl grid grid-cols-2 md:grid-cols-3 gap-5 sm:gap-6">
             {subBrands.map((b) => (
